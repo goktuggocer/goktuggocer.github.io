@@ -8,6 +8,7 @@
 <meta property="og:description" content="Team game projects, 3D models and animation.">
 <meta property="og:image" content="cs2-sarnic-kapak.webp">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1024 1024%22%3E%3Crect width=%221024%22 height=%221024%22 rx=%22220%22 fill=%22%2324124A%22/%3E%3Cg fill=%22none%22 stroke-width=%2280%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 transform=%22translate%28512 512%29 scale%28.86%29 translate%28-512 -512%29%22%3E%3Cg stroke=%22%23FFC531%22%3E%3Cpath d=%22M593.1 398.9A160 160 0 1 0 640 512%22/%3E%3Cpath d=%22M528 512H864%22/%3E%3C/g%3E%3Cpath stroke=%22%23fff%22 d=%22M704 160H216A56 56 0 0 0 160 216V808A56 56 0 0 0 216 864H808A56 56 0 0 0 864 808V512%22/%3E%3C/g%3E%3C/svg%3E">
 <title>Göktuğ Göçer Viewport</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -52,6 +53,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--panel);border-bottom:1px solid var(--line);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)))}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px;padding-inline:max(16px,env(safe-area-inset-left,0px))}
 .brand{font:800 15px var(--display);font-stretch:125%;text-decoration:none;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.gg{flex:none}.gg-out,.gg-in{stroke:#24124A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .gg-out{stroke:#fff}:root:not([data-theme="light"]) .gg-in{stroke:#FFC531}}
+:root[data-theme="dark"] .gg-out{stroke:#fff}:root[data-theme="dark"] .gg-in{stroke:#FFC531}
 .brand i{display:inline-grid;grid-template-columns:repeat(3,4px);gap:2px}
 .brand i b{width:4px;height:12px;border-radius:1px}
 .bar ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
@@ -273,7 +277,7 @@ footer{padding-block:28px 44px;display:flex;justify-content:space-between;gap:12
 
 
 <header class="bar"><div class="wrap">
-  <a class="brand" href="#top"><i aria-hidden="true"><b style="background:var(--x)"></b><b style="background:var(--y)"></b><b style="background:var(--z)"></b></i><span>GÖKTUĞ GÖÇER</span></a>
+  <a class="brand" href="#top"><svg class="gg" viewBox="88 88 848 848" width="26" height="26" aria-hidden="true" fill="none" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"><g class="gg-in"><path d="M593.1 398.9A160 160 0 1 0 640 512"/><path d="M528 512H864"/></g><path class="gg-out" d="M704 160H216A56 56 0 0 0 160 216V808A56 56 0 0 0 216 864H808A56 56 0 0 0 864 808V512"/></svg><span>GÖKTUĞ GÖÇER</span></a>
   <ul><li><a href="#projects">Projects</a></li><li><a href="#models">Models</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
 </div></header>
 
